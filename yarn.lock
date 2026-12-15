@@ -1141,10 +1141,10 @@ sax@~1.1.1:
   resolved "https://registry.yarnpkg.com/sax/-/sax-1.1.6.tgz#5d616be8a5e607d54e114afae55b7eaf2fcc3240"
   integrity sha512-8zci48uUQyfqynGDSkUMD7FCJB96hwLnlZOXlgs1l3TX+LW27t3psSWKUxC0fxVgA86i8tL4NwGcY1h/6t3ESg==
 
-sdc-qrf@^1.1.0-alpha.16:
-  version "1.1.0-alpha.16"
-  resolved "https://registry.yarnpkg.com/sdc-qrf/-/sdc-qrf-1.1.0-alpha.16.tgz#37504552eb00a940ac5953a548dd6aab0bad407a"
-  integrity sha512-dI65y9YvGPl/8OhzYFw8ICGY8bKyYzPRyWIqXWJ0TFXnoJ192msW5OoVQZWZvJQaip6WDjEneqKsQ1rX7v3JeA==
+sdc-qrf@^1.1.0-alpha.17:
+  version "1.1.0-alpha.17"
+  resolved "https://registry.yarnpkg.com/sdc-qrf/-/sdc-qrf-1.1.0-alpha.17.tgz#a0162778f391c7e954998f6d4138dca8369cb656"
+  integrity sha512-ahfHxPrQipd88mD1mvrGM1t6/2caTDEY9NcLFsvLrVA3djiGY7b6h8GlL/Ud44bx4CkuTtlDNsOqxUyxskkbXg==
   dependencies:
     classnames "^2.5.1"
     fhirpath "^3.18.0"
